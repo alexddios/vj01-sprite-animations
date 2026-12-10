@@ -31,6 +31,6 @@ Las imágenes se cargan con rutas relativas (`res/...`), así que hay que ejecut
 
 ## Documentación
 
-La documentación completa (arquitectura, diagramas, hilos, referencia de clases y posibles mejoras) está en [`Documentacion/T2 - VJ01 - Animaciones con sprites.md`](../Documentacion/T2%20-%20VJ01%20-%20Animaciones%20con%20sprites.md).
+La documentación completa (arquitectura, diagramas, hilos, referencia de clases y posibles mejoras) está en [`docs/T2 - VJ01 - Animaciones con sprites.md`](docs/T2%20-%20VJ01%20-%20Animaciones%20con%20sprites.md).
 
 Se puede probar en el navegador en [alexddios.github.io/proyectos/animaciones](https://alexddios.github.io/proyectos/animaciones).
